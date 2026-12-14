@@ -22,5 +22,5 @@ python3 expiry.py servers.json --json
 
 ## Roadmap
 - Webhook / Telegram notifications
-- Provider API sync (DMIT, Tencent, Huawei)
+- Provider API sync
 - HTML status page export
