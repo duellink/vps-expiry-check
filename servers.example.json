@@ -1,1 +1,4 @@
-[{"name": "example", "provider": "ExampleCloud", "expiry": "2027-01-02", "price": "$10/month"}]
+[
+  {"name": "web-01", "provider": "DMIT", "expiry": "2027-01-02", "price": "$10.90/month", "monthly_usd": 10.9, "host": "example.com", "traffic_gb": 500, "traffic_used_gb": 6.14},
+  {"name": "game", "provider": "Tencent", "expiry": "2027-04-11", "price": "free extension", "monthly_usd": 0, "traffic_gb": 200}
+]
